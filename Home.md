@@ -34,7 +34,7 @@ You'll have to create for Your self a user account and use `go get` to install a
 
 aipsetup it self is being developed with under following environment variables:
 `GOPATH=/home/agu/gopath_clean:/home/agu/gopath_work`
-which is result of profile.d script /etc/profile.d/SET/009.go1.11.x86_64-pc-linux-gnu.x86_64-pc-linux-gnu.sh
+which is result of profile.d script `/etc/profile.d/SET/009.go1.11.x86_64-pc-linux-gnu.x86_64-pc-linux-gnu.sh`
 
 ```bash
 #!/bin/bash
