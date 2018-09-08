@@ -20,9 +20,9 @@ Inside of root.squash is full copy of installed Horizon GNU+Linux system. (with 
 
 ## How to use Horizon bootable image?
 
-You can load it with virtualization software, like Qemu, or it as `cat horizon.img > /dev/sd?` to flash drive of greater size.
+You can load it with virtualization software, like Qemu, or write it as `cat horizon.img > /dev/sd?` to flash drive of greater size.
 
-After You booting with Horizon bootable image, You'll endup in bash (pid 0), from which You can `exec /usr/lib/systemd/systemd` or do some other things.. for instance, You can partition Your hard drive with cfdisk, install GRUB (or extlinux) on it and copy all distribution's files onto new partition and, by doing so, install Horizon onto Your computer.
+After Your booting with Horizon bootable image, You'll end up in bash (pid 0), from which You can `exec /usr/lib/systemd/systemd` or do some other things.. for instance, You can partition Your hard drive with cfdisk, install GRUB (or extlinux) on it and copy all distribution's files onto new partition and, by doing so, install Horizon onto Your computer.
 
 ## How to setup GUI and X11?
 
