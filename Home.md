@@ -32,7 +32,7 @@ The only currently working GUI for Horizon is OpenBox. `ln -sn /etc/X11/xinit/xi
 
 You'll have to create for Your self a user account and use `go get` to install aipsetup.
 
-aipsetup it self is being developed with under following environment variables:
+aipsetup it self is being developed under following environment variables:
 `GOPATH=/home/agu/gopath_clean:/home/agu/gopath_work`
 which is result of profile.d script `/etc/profile.d/SET/009.go1.11.x86_64-pc-linux-gnu.x86_64-pc-linux-gnu.sh`
 
