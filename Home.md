@@ -56,3 +56,6 @@ export PATH+=":$TEMP_PATH/bin"
 unset TEMP_GOPATH
 ```
 
+## Reporting issues
+
+User aipsetup's issue board https://github.com/AnimusPEXUS/aipsetup/issues
