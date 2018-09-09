@@ -2,7 +2,7 @@ aipsetup intended to be used on all stages of distribution maintenance: from pac
 
 example of GNU+Linux distribution, built using aipsetup is Horizon GNU+Linux.
 
-Horizon is the work in progress. Currently it's a highly personal GNU+Linux distribution, and it's requires a wast of time and money, if it is to progress to something wider or specifier. Donations are highly appreciated, as well as suggestions on how to level Horizon up and make it high quality product.
+Horizon is the work in progress. Currently it's a highly personal GNU+Linux distribution, and it's requires a vast amount of time and money, if it is to progress to something wider or specifier. Donations are highly appreciated, as well as suggestions on how to level Horizon up and make it high quality product.
 
 ## Download Horizon
 
