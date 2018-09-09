@@ -8,7 +8,7 @@ Horizon is the work in progress. Currently it's a highly personal GNU+Linux dist
 
 https://drive.google.com/drive/folders/1n82AqJX4Dv-YP-sa734DOldaFx42rUY7?usp=sharing
 
-## What is inside Horizon-####.##.##.img?
+## What is inside of Horizon-####.##.##.img?
 
 Horizon-####.##.##.img is GRUB bootable GPT partition table with two partitions: 
 1. GRUB (BIOS boot) partition, 
